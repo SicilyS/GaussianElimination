@@ -24,4 +24,4 @@ Technical Concepts
 
 Sample Files
 
-The repository includes sample input (`m_in`) and output (`m_out`) files demonstrating the program's matrix input format and resulting solutions. These provide examples of systems of linear equations that can be processed by the program.
+The repository includes sample input (`min`) and output (`mout`) files demonstrating the program's matrix input format and resulting solutions. These provide examples of systems of linear equations that can be processed by the program.
